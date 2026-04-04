@@ -14,7 +14,7 @@ st.title("🚗 Auto-Expert: مساعدك الذكي للسيارات")
 st.markdown("---")
 
 # مفتاح الـ API (تأكد إنه شغال)
-api_key = "AIzaSyB6Jc9UUaYexpV6L-n0ZJKRz9TxVjskYls" 
+api_key = "###############################" 
 os.environ["GOOGLE_API_KEY"] = api_key
 
 # ==========================================
