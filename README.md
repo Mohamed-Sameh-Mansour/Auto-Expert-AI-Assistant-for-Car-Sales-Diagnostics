@@ -84,12 +84,9 @@ Auto_Expert/
 ├── sales_agent.ipynb               # دفتر تنظيف بيانات السيارات وتطوير وكيل المبيعات (Sales Agent)
 ├── requirements.txt                # قائمة المكتبات والاعتماديات المطلوبة للمشروع
 │
-├── data/                           # مجلد البيانات الأساسي
-│   ├── 2012 Hyundai Elantra Workshop Manual.pdf  # كتالوج صيانة هيونداي النترا (846 صفحة)
-│   ├── N16-pulsar-almera/          # مجلد كتالوجات نيسان صني/البيرا N16 (21 ملف PDF - 2898 صفحة)
-│   ├── automotive_knowledge.json  # قاموس المصطلحات العامية وخريطة الأعراض المصرية
-│   ├── Car_Egypt_all.csv           # بيانات السيارات الخام في مصر
-│   └── cleaned_car_data.csv        # البيانات المعالجة والمُنظفة للسيارات
+├── automotive_knowledge.json       # قاموس المصطلحات العامية وخريطة الأعراض المصرية
+├── Car_Egypt_all.csv               # بيانات السيارات الخام في مصر
+├── cleaned_car_data.csv            # البيانات المعالجة والمُنظفة للسيارات
 │
 └── faiss_index_mechanic/           # قاعدة المتجهات المحفوظة محلياً (FAISS Vector Store)
     ├── index.faiss                 # الملف المتجهي
@@ -122,14 +119,14 @@ Auto_Expert/
 ---
 
 ### 3. قاموس مصطلحات الأعطال والقطع المصرية (Slang Dictionary)
-الملف `data/automotive_knowledge.json` يتكون من قسمين رئيسيين:
+الملف `automotive_knowledge.json` يتكون من قسمين رئيسيين:
 - **`parts_translation`:** ترجمة أسماء القطع بلغة الصنايعية إلى الإنجليزية (مثل: *عفشة ⬅️ Suspension System*، *كوبلن ⬅️ CV Joint*، *طرمبة بنزين ⬅️ Fuel Pump*).
 - **`symptoms_map`:** ربط الكلمات المفتاحية والأعراض الشائعة باللغة العامية بعبارات بحث هندسية في الكتالوجات (مثل: ربط كلمة *"تنتش" / "مخنوقة"* بعبارة البحث *Engine Hesitation / Jerking / Misfire*).
 
 ---
 
 ### 4. وكيل المبيعات والأسعار (Sales Agent)
-- **قاعدة البيانات:** `data/cleaned_car_data.csv` المحتوية على **10,530 سيارة**.
+- **قاعدة البيانات:** `cleaned_car_data.csv` المحتوية على **10,530 سيارة**.
 - **المُعالج (Data Cleaning):** تم تنظيف أسعار السيارات واستخراج الأرقام من النصوص وحذف الكلمات الزائدة (`EGP`, `,`، وتحويل `New` إلى `0` في المسافات).
 - **النموذج:** `create_pandas_dataframe_agent` باستخدام `Gemini 2.5 Flash` مما يسمح بالإجابة على الاستفسارات المعقدة باللغة الطبيعية مباشرة من DataFrame دون الحاجة لـ SQL (مثل: *"ايه اغلى عربية BMW عندك؟"* أو *"عايز عربية عائلية مريحة بحدود 1.5 مليون جنيه"*).
 
@@ -155,7 +152,7 @@ Auto_Expert/
 1. **تأكيد وجود المجلد المصدري وتفعيل البيئة الافتراضية:**
    ```bash
    # الدخول لمجلد المشروع
-   cd "c:/vs code college/Final project NLP/Auto_Expert"
+   cd Auto-Expert-AI-Assistant-for-Car-Sales-Diagnostics
 
    # إنشاء بيئة افتراضية (في حال عدم وجود venv)
    python -m venv venv
@@ -181,7 +178,7 @@ Auto_Expert/
 
 ### 1. معالجة البيانات وبناء قاعدة المعرفة (اختياري - البيانات جاهزة بالكامل):
 إذا أردت إعادة تنظيف البيانات وبناء قاعدة المتجهات من جديد:
-- قم بتشغيل الخلايا في `sales_agent.ipynb` لتنظيف ملف السيارات وإنشاء `data/cleaned_car_data.csv`.
+- قم بتشغيل الخلايا في `sales_agent.ipynb` لتنظيف ملف السيارات وإنشاء `cleaned_car_data.csv`.
 - قم بتشغيل الخلايا في `build_knowledge_base.ipynb` لقراءة الـ PDFs وإنشاء مجلد `faiss_index_mechanic`.
 
 ### 2. تشغيل تطبيق الويب (Streamlit App):
