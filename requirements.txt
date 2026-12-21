@@ -9,3 +9,4 @@ protobuf==3.20.3
 tf-keras
 ipykernel
 pandas
+python-dotenv

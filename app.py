@@ -1,6 +1,7 @@
 import streamlit as st
 import os
 import pandas as pd
+from dotenv import load_dotenv
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -9,13 +10,11 @@ from langchain_experimental.agents.agent_toolkits import create_pandas_dataframe
 # ==========================================
 # 1. إعدادات الصفحة والمفتاح
 # ==========================================
+load_dotenv()  # يقرأ GOOGLE_API_KEY من ملف .env
+
 st.set_page_config(page_title="Auto-Expert AI", page_icon="🚗", layout="wide")
 st.title("🚗 Auto-Expert: مساعدك الذكي للسيارات")
 st.markdown("---")
-
-# مفتاح الـ API (تأكد إنه شغال)
-api_key = "###############################" 
-os.environ["GOOGLE_API_KEY"] = api_key
 
 # ==========================================
 # 2. تجهيز الميكانيكي (Mechanic Brain)
