@@ -6,7 +6,7 @@
 [![VectorDB](https://img.shields.io/badge/VectorStore-FAISS-blueviolet.svg)](https://github.com/facebookresearch/faiss)
 [![UI](https://img.shields.io/badge/UI-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-> **مشروع تخرج / NLP Final Project**  
+> **مشروع جامعي لمادة معالجة اللغات الطبيعية (NLP) / University NLP Course Project**  
 > نظام ذكاء اصطناعي تفاعلي متكامل يعمل بوكلاء متعددين (**Multi-Agent System**) يفهم ويتحدث **باللهجة المصرية العامية (لهجة صنايعية ومشتريين السيارات في مصر)**. يقدم النظام استشارات ميكانيكية دقيقة تعتمد على كتالوجات الصيانة الأصلية للسيارات (**RAG Architecture**)، بالإضافة إلى مستشار مبيعات ذكي يجيب على استفسارات الأسعار وسوق السيارات بناءً على قاعدة بيانات ضخمة (+10,500 سيارة).
 
 ---
@@ -166,10 +166,14 @@ Auto_Expert/
    pip install -r requirements.txt
    ```
 
-3. **إعداد مفتاح API Key:**
-   يمكنك إعداد مفتاح API عبر ملف البيئة أو كتابته في `app.py` في المتغير:
-   ```python
-   os.environ["GOOGLE_API_KEY"] = "YOUR_GEMINI_API_KEY"
+3. **إعداد مفتاح API Key عبر ملف `.env`:**
+   انسخ ملف `.env.example` إلى `.env` وضع مفتاحك فيه. لا تكتب المفتاح داخل الكود، ولا ترفع ملف `.env` إلى المستودع (مستبعد في `.gitignore`):
+   ```bash
+   cp .env.example .env
+   ```
+   ثم عدّل السطر التالي داخل `.env`:
+   ```bash
+   GOOGLE_API_KEY=your_gemini_api_key_here
    ```
 
 ---
