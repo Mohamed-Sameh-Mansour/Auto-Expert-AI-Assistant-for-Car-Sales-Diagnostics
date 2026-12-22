@@ -219,7 +219,7 @@ Auto-Expert-AI-Assistant-for-Car-Sales-Diagnostics/
 - **Rebuilding the indexes:** Place the manuals at `data/2012 Hyundai Elantra Workshop Manual.pdf` and `data/N16-pulsar-almera/*.pdf` (21 files), then:
   - Baseline index (`faiss_index_mechanic/`): run the fusion cell in `build_knowledge_base.ipynb`.
   - Structure-aware index (`faiss_index_v2/`): run `python build_index_v2.py`.
-- **API keys:** Never commit hardcoded keys. Read `GOOGLE_API_KEY` from the environment before running `app.py` or the evaluation scripts.
+- **API keys:** Never commit hardcoded keys. Put `GOOGLE_API_KEY` in a `.env` file (copy `.env.example` to `.env`) or in the environment before running `app.py` or the evaluation scripts; `app.py` loads it from `.env` with `load_dotenv()`. Never put the key in the source code.
 
 ## How to Reproduce
 
@@ -232,7 +232,14 @@ Auto-Expert-AI-Assistant-for-Car-Sales-Diagnostics/
    pip install rank-bm25
    ```
 
-2. **Set `GOOGLE_API_KEY`** (needed only for end-to-end LLM generation; skip when passing `--skip-llm`):
+2. **Set `GOOGLE_API_KEY`** in a `.env` file (needed only for end-to-end LLM generation; skip when passing `--skip-llm`):
+
+   ```bash
+   cp .env.example .env
+   # then edit .env and set GOOGLE_API_KEY=your_gemini_api_key_here
+   ```
+
+   The app loads the key from `.env` with `load_dotenv()`; never write it in `app.py` or any other source file. If you prefer a shell variable for a single session instead:
 
    ```powershell
    $env:GOOGLE_API_KEY = "YOUR_GEMINI_API_KEY"
@@ -280,7 +287,7 @@ Auto-Expert-AI-Assistant-for-Car-Sales-Diagnostics/
 
    Full comparative results across `eval/questions_20.csv`, `eval/questions_30_new.csv`, and `eval/questions_50.csv` are stored in `eval/results_50_retrieval.json`.
 
-7. **Run the Streamlit UI** (after replacing any hardcoded API key in `app.py` with an environment variable read):
+7. **Run the Streamlit UI** (`app.py` reads `GOOGLE_API_KEY` from `.env` via `load_dotenv()`):
 
    ```bash
    streamlit run app.py
