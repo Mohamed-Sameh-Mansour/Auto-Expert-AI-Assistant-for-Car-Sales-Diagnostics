@@ -5,7 +5,11 @@ langchain-google-genai
 faiss-cpu
 pypdf
 sentence-transformers
-protobuf==3.20.3
+protobuf
 tf-keras
 ipykernel
 pandas
+python-dotenv
+streamlit
+langchain-experimental
+tabulate
