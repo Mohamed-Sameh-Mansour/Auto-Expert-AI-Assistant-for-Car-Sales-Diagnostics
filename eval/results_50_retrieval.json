@@ -1,0 +1,6290 @@
+{
+  "baseline_orig_20": {
+    "n": 20,
+    "hit_at_1": "4/20",
+    "hit_at_1_pct": 20.0,
+    "hit_at_3": "10/20",
+    "hit_at_3_pct": 50.0,
+    "hit_at_5": "10/20",
+    "hit_at_5_pct": 50.0,
+    "mrr_at_10": 0.3333,
+    "ret_p50_ms": 16.58,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 16.58,
+    "ret_total_p95_ms": 42.28,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 31.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.52,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.58,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 13.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 15.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 14.66,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.34,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 24.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 42.28,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 17.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 23.54,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 19.35,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 20.38,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 17.4,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 19.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 14.63,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "baseline_new_30": {
+    "n": 30,
+    "hit_at_1": "11/30",
+    "hit_at_1_pct": 36.7,
+    "hit_at_3": "17/30",
+    "hit_at_3_pct": 56.7,
+    "hit_at_5": "19/30",
+    "hit_at_5_pct": 63.3,
+    "mrr_at_10": 0.4881,
+    "ret_p50_ms": 15.58,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 15.58,
+    "ret_total_p95_ms": 17.3,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 16.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.75,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.67,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.98,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 17.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.5,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.95,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 15.01,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.61,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": null,
+        "ret_ms": 16.11,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.58,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 16.88,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.23,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 15.1,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 14.43,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 13.68,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 15.79,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 16.15,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 16.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 14.76,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.55,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 17.52,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 16.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.29,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 14.98,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.72,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "baseline_all_50": {
+    "n": 50,
+    "hit_at_1": "15/50",
+    "hit_at_1_pct": 30.0,
+    "hit_at_3": "27/50",
+    "hit_at_3_pct": 54.0,
+    "hit_at_5": "29/50",
+    "hit_at_5_pct": 58.0,
+    "mrr_at_10": 0.4262,
+    "ret_p50_ms": 15.28,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 15.28,
+    "ret_total_p95_ms": 18.25,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.68,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.79,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.1,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 14.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 14.11,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.95,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 15.28,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.53,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 13.53,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.34,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.79,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.94,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.15,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 13.89,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.03,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 16.57,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.58,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.34,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 14.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 13.93,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.71,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 14.41,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 16.56,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.07,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 14.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 17.74,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": null,
+        "ret_ms": 16.05,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 17.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 17.57,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 17.83,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 18.93,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 15.46,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 15.39,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 15.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 16.35,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 18.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 17.39,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 18.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 16.45,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.49,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 16.14,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 16.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 15.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 14.0,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 13.97,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "chunking_dense_orig_20": {
+    "n": 20,
+    "hit_at_1": "2/20",
+    "hit_at_1_pct": 10.0,
+    "hit_at_3": "8/20",
+    "hit_at_3_pct": 40.0,
+    "hit_at_5": "10/20",
+    "hit_at_5_pct": 50.0,
+    "mrr_at_10": 0.2642,
+    "ret_p50_ms": 11.69,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 11.69,
+    "ret_total_p95_ms": 18.83,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 18.83,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 10.97,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.89,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 10.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 11.99,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.8,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.89,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.9,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.71,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.26,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": null,
+        "ret_ms": 10.5,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.88,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.93,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.68,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.0,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "chunking_dense_new_30": {
+    "n": 30,
+    "hit_at_1": "11/30",
+    "hit_at_1_pct": 36.7,
+    "hit_at_3": "19/30",
+    "hit_at_3_pct": 63.3,
+    "hit_at_5": "22/30",
+    "hit_at_5_pct": 73.3,
+    "mrr_at_10": 0.51,
+    "ret_p50_ms": 11.77,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 11.77,
+    "ret_total_p95_ms": 14.4,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.46,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.17,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.11,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.87,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.6,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.19,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.74,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.55,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.1,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 14.4,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 12.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.92,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.19,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 10.2,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 12.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 11.77,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.39,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 11.13,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": null,
+        "ret_ms": 11.89,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 11.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 11.08,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.46,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.36,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 10.98,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "chunking_dense_all_50": {
+    "n": 50,
+    "hit_at_1": "13/50",
+    "hit_at_1_pct": 26.0,
+    "hit_at_3": "27/50",
+    "hit_at_3_pct": 54.0,
+    "hit_at_5": "32/50",
+    "hit_at_5_pct": 64.0,
+    "mrr_at_10": 0.4117,
+    "ret_p50_ms": 11.92,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 11.92,
+    "ret_total_p95_ms": 13.28,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.58,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.85,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.38,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.92,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 14.05,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 10.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 11.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.34,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.5,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 10.85,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.39,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.53,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.94,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": null,
+        "ret_ms": 11.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.5,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.74,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.12,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.35,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.15,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.55,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 11.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.04,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.27,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.54,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.12,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.08,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.22,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 13.28,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 11.53,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.27,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.25,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.86,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.86,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 12.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 11.49,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 11.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 12.17,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": null,
+        "ret_ms": 12.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 12.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 14.38,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 12.43,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 11.92,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 12.12,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 12.44,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_orig_20": {
+    "n": 20,
+    "hit_at_1": "3/20",
+    "hit_at_1_pct": 15.0,
+    "hit_at_3": "14/20",
+    "hit_at_3_pct": 70.0,
+    "hit_at_5": "14/20",
+    "hit_at_5_pct": 70.0,
+    "mrr_at_10": 0.3917,
+    "ret_p50_ms": 28.11,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 28.11,
+    "ret_total_p95_ms": 34.12,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 28.68,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 24.4,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 30.05,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 26.7,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 29.22,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 31.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.14,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 26.87,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 27.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 34.12,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 28.11,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 28.87,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 26.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 26.7,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 27.57,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.23,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.13,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 28.07,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_new_30": {
+    "n": 30,
+    "hit_at_1": "17/30",
+    "hit_at_1_pct": 56.7,
+    "hit_at_3": "22/30",
+    "hit_at_3_pct": 73.3,
+    "hit_at_5": "25/30",
+    "hit_at_5_pct": 83.3,
+    "mrr_at_10": 0.6728,
+    "ret_p50_ms": 33.68,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 33.68,
+    "ret_total_p95_ms": 40.06,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 36.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 29.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.88,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 35.67,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.67,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 38.08,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 29.83,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.82,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.72,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.37,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 40.06,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.94,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 35.03,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.42,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 32.89,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.97,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 41.73,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.61,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 32.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 33.68,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 31.78,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 32.62,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 39.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.8,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.55,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 35.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 31.33,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_all_50": {
+    "n": 50,
+    "hit_at_1": "20/50",
+    "hit_at_1_pct": 40.0,
+    "hit_at_3": "36/50",
+    "hit_at_3_pct": 72.0,
+    "hit_at_5": "39/50",
+    "hit_at_5_pct": 78.0,
+    "mrr_at_10": 0.5603,
+    "ret_p50_ms": 31.83,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 31.83,
+    "ret_total_p95_ms": 38.21,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 28.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 24.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 30.34,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 25.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 29.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 29.48,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 25.29,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.3,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.03,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 27.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 34.15,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 27.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.71,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 27.18,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 26.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 36.18,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 29.22,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.48,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 30.6,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.86,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 25.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.87,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.22,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 36.01,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 31.88,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.6,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 38.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.23,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 40.31,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.17,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.08,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.64,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.79,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.8,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 38.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 32.61,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 35.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 35.13,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 35.99,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 33.74,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.98,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 36.78,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.27,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.92,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 36.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": null,
+        "ret_ms": 31.83,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_filter_orig_20": {
+    "n": 20,
+    "hit_at_1": "4/20",
+    "hit_at_1_pct": 20.0,
+    "hit_at_3": "13/20",
+    "hit_at_3_pct": 65.0,
+    "hit_at_5": "15/20",
+    "hit_at_5_pct": 75.0,
+    "mrr_at_10": 0.4442,
+    "ret_p50_ms": 23.35,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 23.35,
+    "ret_total_p95_ms": 29.76,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.49,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.74,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.0,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.76,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.35,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.83,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.43,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.1,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.05,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 24.5,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.52,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 26.88,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.17,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.81,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.35,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.96,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.76,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 28.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 25.72,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_filter_new_30": {
+    "n": 30,
+    "hit_at_1": "18/30",
+    "hit_at_1_pct": 60.0,
+    "hit_at_3": "24/30",
+    "hit_at_3_pct": 80.0,
+    "hit_at_5": "27/30",
+    "hit_at_5_pct": 90.0,
+    "mrr_at_10": 0.7187,
+    "ret_p50_ms": 27.65,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 27.65,
+    "ret_total_p95_ms": 36.02,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.52,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.69,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.4,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.2,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.77,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.01,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.21,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.38,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.64,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.76,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 17.26,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.84,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 17.8,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.87,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.14,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.91,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.59,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 28.47,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.01,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.51,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 36.02,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 38.73,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.95,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 33.22,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.12,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.01,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.17,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.14,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "hybrid_rrf10_filter_all_50": {
+    "n": 50,
+    "hit_at_1": "22/50",
+    "hit_at_1_pct": 44.0,
+    "hit_at_3": "37/50",
+    "hit_at_3_pct": 74.0,
+    "hit_at_5": "42/50",
+    "hit_at_5_pct": 84.0,
+    "mrr_at_10": 0.6089,
+    "ret_p50_ms": 23.03,
+    "rrk_p50_ms": 0.0,
+    "ret_total_p50_ms": 23.03,
+    "ret_total_p95_ms": 32.85,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.26,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.42,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.56,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.98,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.24,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.45,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.11,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.49,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.18,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.95,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 5,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.03,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.13,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 24.95,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.29,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 23.65,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 6,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 24.77,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 25.85,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 26.56,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 25.43,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.72,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.98,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 10.99,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.18,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.92,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.96,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.43,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 7,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.05,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.86,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.71,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.48,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.49,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.67,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.51,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.03,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.51,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.4,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.66,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.52,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.44,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.32,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.63,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.09,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 33.47,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.72,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.55,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.85,
+        "rrk_ms": 0.0
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.07,
+        "rrk_ms": 0.0
+      }
+    ]
+  },
+  "rerank_nofilter_orig_20": {
+    "n": 20,
+    "hit_at_1": "4/20",
+    "hit_at_1_pct": 20.0,
+    "hit_at_3": "12/20",
+    "hit_at_3_pct": 60.0,
+    "hit_at_5": "14/20",
+    "hit_at_5_pct": 70.0,
+    "mrr_at_10": 0.4118,
+    "ret_p50_ms": 30.91,
+    "rrk_p50_ms": 792.88,
+    "ret_total_p50_ms": 823.78,
+    "ret_total_p95_ms": 1006.9,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": null,
+        "ret_ms": 26.63,
+        "rrk_ms": 789.91
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 28.12,
+        "rrk_ms": 727.78
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 31.99,
+        "rrk_ms": 790.66
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.3,
+        "rrk_ms": 819.07
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 29.37,
+        "rrk_ms": 792.88
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.94,
+        "rrk_ms": 804.9
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.33,
+        "rrk_ms": 829.26
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.74,
+        "rrk_ms": 742.47
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.84,
+        "rrk_ms": 788.37
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 32.24,
+        "rrk_ms": 824.44
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 30.91,
+        "rrk_ms": 766.95
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 38.56,
+        "rrk_ms": 765.39
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 30.76,
+        "rrk_ms": 839.99
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 47.32,
+        "rrk_ms": 959.59
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 35.89,
+        "rrk_ms": 790.81
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 28.58,
+        "rrk_ms": 922.94
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 40.53,
+        "rrk_ms": 801.97
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 38.09,
+        "rrk_ms": 802.81
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 34.55,
+        "rrk_ms": 770.17
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 9,
+        "filter_applied": null,
+        "ret_ms": 30.36,
+        "rrk_ms": 770.99
+      }
+    ]
+  },
+  "rerank_nofilter_new_30": {
+    "n": 30,
+    "hit_at_1": "16/30",
+    "hit_at_1_pct": 53.3,
+    "hit_at_3": "25/30",
+    "hit_at_3_pct": 83.3,
+    "hit_at_5": "25/30",
+    "hit_at_5_pct": 83.3,
+    "mrr_at_10": 0.6681,
+    "ret_p50_ms": 37.34,
+    "rrk_p50_ms": 781.12,
+    "ret_total_p50_ms": 818.46,
+    "ret_total_p95_ms": 1052.48,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 38.66,
+        "rrk_ms": 848.84
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 32.12,
+        "rrk_ms": 786.39
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 29.84,
+        "rrk_ms": 778.6
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 26.18,
+        "rrk_ms": 758.47
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.34,
+        "rrk_ms": 759.94
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.14,
+        "rrk_ms": 676.18
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.02,
+        "rrk_ms": 768.44
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 42.12,
+        "rrk_ms": 836.62
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 43.49,
+        "rrk_ms": 907.15
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.49,
+        "rrk_ms": 831.05
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.5,
+        "rrk_ms": 638.63
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 36.91,
+        "rrk_ms": 767.48
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 9,
+        "filter_applied": null,
+        "ret_ms": 41.95,
+        "rrk_ms": 649.33
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.53,
+        "rrk_ms": 829.06
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 38.57,
+        "rrk_ms": 761.24
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.27,
+        "rrk_ms": 760.65
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.84,
+        "rrk_ms": 753.99
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.08,
+        "rrk_ms": 758.15
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 38.86,
+        "rrk_ms": 757.73
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 34.8,
+        "rrk_ms": 807.34
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.26,
+        "rrk_ms": 818.95
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 38.02,
+        "rrk_ms": 697.91
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.33,
+        "rrk_ms": 770.64
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 33.33,
+        "rrk_ms": 781.12
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 48.13,
+        "rrk_ms": 1135.68
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 50.93,
+        "rrk_ms": 1001.55
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 55.87,
+        "rrk_ms": 884.27
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 41.38,
+        "rrk_ms": 853.44
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 44.3,
+        "rrk_ms": 835.2
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 36.49,
+        "rrk_ms": 833.26
+      }
+    ]
+  },
+  "rerank_nofilter_all_50": {
+    "n": 50,
+    "hit_at_1": "20/50",
+    "hit_at_1_pct": 40.0,
+    "hit_at_3": "37/50",
+    "hit_at_3_pct": 74.0,
+    "hit_at_5": "39/50",
+    "hit_at_5_pct": 78.0,
+    "mrr_at_10": 0.5656,
+    "ret_p50_ms": 35.28,
+    "rrk_p50_ms": 793.22,
+    "ret_total_p50_ms": 828.5,
+    "ret_total_p95_ms": 902.82,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": null,
+        "ret_ms": 32.39,
+        "rrk_ms": 776.72
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 25.75,
+        "rrk_ms": 703.38
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 34.74,
+        "rrk_ms": 813.59
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 31.87,
+        "rrk_ms": 791.4
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 35.28,
+        "rrk_ms": 823.67
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 26.73,
+        "rrk_ms": 816.74
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 32.34,
+        "rrk_ms": 784.87
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 27.02,
+        "rrk_ms": 764.34
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 29.35,
+        "rrk_ms": 812.67
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 31.43,
+        "rrk_ms": 911.23
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.84,
+        "rrk_ms": 864.06
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 43.69,
+        "rrk_ms": 836.22
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 37.52,
+        "rrk_ms": 832.0
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": null,
+        "ret_ms": 35.41,
+        "rrk_ms": 798.16
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 28.26,
+        "rrk_ms": 771.83
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 27.2,
+        "rrk_ms": 817.41
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 31.23,
+        "rrk_ms": 809.88
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 36.32,
+        "rrk_ms": 824.97
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 35.96,
+        "rrk_ms": 841.22
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 9,
+        "filter_applied": null,
+        "ret_ms": 36.96,
+        "rrk_ms": 789.45
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.54,
+        "rrk_ms": 773.44
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 33.54,
+        "rrk_ms": 782.33
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 31.19,
+        "rrk_ms": 769.56
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 31.99,
+        "rrk_ms": 793.22
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 34.61,
+        "rrk_ms": 799.73
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 30.05,
+        "rrk_ms": 688.73
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 42.09,
+        "rrk_ms": 777.51
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": null,
+        "ret_ms": 39.01,
+        "rrk_ms": 772.32
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": null,
+        "ret_ms": 32.15,
+        "rrk_ms": 802.72
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.66,
+        "rrk_ms": 833.16
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 42.15,
+        "rrk_ms": 675.38
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 40.6,
+        "rrk_ms": 772.48
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 9,
+        "filter_applied": null,
+        "ret_ms": 39.43,
+        "rrk_ms": 662.33
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 40.85,
+        "rrk_ms": 860.63
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 42.2,
+        "rrk_ms": 822.26
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 38.66,
+        "rrk_ms": 809.51
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.39,
+        "rrk_ms": 748.32
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 28.44,
+        "rrk_ms": 740.33
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 45.39,
+        "rrk_ms": 768.86
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 32.84,
+        "rrk_ms": 809.08
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.25,
+        "rrk_ms": 765.7
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": null,
+        "ret_ms": 33.17,
+        "rrk_ms": 695.43
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.16,
+        "rrk_ms": 781.81
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 31.57,
+        "rrk_ms": 829.59
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 37.38,
+        "rrk_ms": 839.23
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 36.38,
+        "rrk_ms": 773.12
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 35.72,
+        "rrk_ms": 803.78
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": null,
+        "ret_ms": 36.52,
+        "rrk_ms": 762.01
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 35.88,
+        "rrk_ms": 780.68
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": null,
+        "ret_ms": 32.89,
+        "rrk_ms": 816.92
+      }
+    ]
+  },
+  "rerank_filter_orig_20": {
+    "n": 20,
+    "hit_at_1": "4/20",
+    "hit_at_1_pct": 20.0,
+    "hit_at_3": "14/20",
+    "hit_at_3_pct": 70.0,
+    "hit_at_5": "16/20",
+    "hit_at_5_pct": 80.0,
+    "mrr_at_10": 0.4383,
+    "ret_p50_ms": 25.07,
+    "rrk_p50_ms": 864.97,
+    "ret_total_p50_ms": 890.03,
+    "ret_total_p95_ms": 1028.73,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.7,
+        "rrk_ms": 752.17
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.99,
+        "rrk_ms": 790.94
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.44,
+        "rrk_ms": 801.74
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.29,
+        "rrk_ms": 781.48
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.57,
+        "rrk_ms": 771.06
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.91,
+        "rrk_ms": 800.68
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.55,
+        "rrk_ms": 832.99
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.74,
+        "rrk_ms": 884.64
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.88,
+        "rrk_ms": 944.48
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 18.53,
+        "rrk_ms": 948.59
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.8,
+        "rrk_ms": 922.71
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 43.52,
+        "rrk_ms": 902.41
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.82,
+        "rrk_ms": 985.21
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.42,
+        "rrk_ms": 889.97
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 27.92,
+        "rrk_ms": 870.08
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 25.07,
+        "rrk_ms": 843.98
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 26.83,
+        "rrk_ms": 873.06
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 33.17,
+        "rrk_ms": 864.97
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.46,
+        "rrk_ms": 838.36
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 26.14,
+        "rrk_ms": 682.02
+      }
+    ]
+  },
+  "rerank_filter_new_30": {
+    "n": 30,
+    "hit_at_1": "16/30",
+    "hit_at_1_pct": 53.3,
+    "hit_at_3": "26/30",
+    "hit_at_3_pct": 86.7,
+    "hit_at_5": "26/30",
+    "hit_at_5_pct": 86.7,
+    "mrr_at_10": 0.6819,
+    "ret_p50_ms": 31.9,
+    "rrk_p50_ms": 833.39,
+    "ret_total_p50_ms": 865.3,
+    "ret_total_p95_ms": 973.96,
+    "per_question": [
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.79,
+        "rrk_ms": 876.17
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.68,
+        "rrk_ms": 831.29
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.86,
+        "rrk_ms": 777.48
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 12.61,
+        "rrk_ms": 893.91
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.96,
+        "rrk_ms": 726.82
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 11.94,
+        "rrk_ms": 846.47
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.76,
+        "rrk_ms": 830.37
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.23,
+        "rrk_ms": 859.3
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.46,
+        "rrk_ms": 835.7
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.96,
+        "rrk_ms": 846.33
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.8,
+        "rrk_ms": 595.45
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.58,
+        "rrk_ms": 837.96
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 20.36,
+        "rrk_ms": 872.63
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.59,
+        "rrk_ms": 907.64
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.85,
+        "rrk_ms": 1002.36
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 46.9,
+        "rrk_ms": 840.42
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 37.08,
+        "rrk_ms": 830.34
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 31.9,
+        "rrk_ms": 812.97
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 42.27,
+        "rrk_ms": 817.16
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 38.73,
+        "rrk_ms": 930.55
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 43.42,
+        "rrk_ms": 899.27
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 37.86,
+        "rrk_ms": 827.74
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 37.19,
+        "rrk_ms": 782.61
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.97,
+        "rrk_ms": 804.8
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 35.0,
+        "rrk_ms": 807.33
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 42.02,
+        "rrk_ms": 774.32
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 33.73,
+        "rrk_ms": 833.39
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 40.13,
+        "rrk_ms": 800.78
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 40.28,
+        "rrk_ms": 807.68
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 37.43,
+        "rrk_ms": 865.75
+      }
+    ]
+  },
+  "rerank_filter_all_50": {
+    "n": 50,
+    "hit_at_1": "20/50",
+    "hit_at_1_pct": 40.0,
+    "hit_at_3": "40/50",
+    "hit_at_3_pct": 80.0,
+    "hit_at_5": "42/50",
+    "hit_at_5_pct": 84.0,
+    "mrr_at_10": 0.5845,
+    "ret_p50_ms": 26.56,
+    "rrk_p50_ms": 814.81,
+    "ret_total_p50_ms": 841.37,
+    "ret_total_p95_ms": 975.59,
+    "per_question": [
+      {
+        "id": "Q01",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.92,
+        "rrk_ms": 803.3
+      },
+      {
+        "id": "Q02",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.22,
+        "rrk_ms": 822.95
+      },
+      {
+        "id": "Q03",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.51,
+        "rrk_ms": 799.63
+      },
+      {
+        "id": "Q04",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.06,
+        "rrk_ms": 814.5
+      },
+      {
+        "id": "Q05",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.87,
+        "rrk_ms": 836.63
+      },
+      {
+        "id": "Q06",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.95,
+        "rrk_ms": 828.62
+      },
+      {
+        "id": "Q07",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.44,
+        "rrk_ms": 804.43
+      },
+      {
+        "id": "Q08",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.26,
+        "rrk_ms": 801.78
+      },
+      {
+        "id": "Q09",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.29,
+        "rrk_ms": 835.14
+      },
+      {
+        "id": "Q10",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.2,
+        "rrk_ms": 817.82
+      },
+      {
+        "id": "Q11",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.85,
+        "rrk_ms": 819.94
+      },
+      {
+        "id": "Q12",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 39.53,
+        "rrk_ms": 794.96
+      },
+      {
+        "id": "Q13",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": true,
+        "rank_at_10": 4,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 33.03,
+        "rrk_ms": 819.28
+      },
+      {
+        "id": "Q14",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.83,
+        "rrk_ms": 810.8
+      },
+      {
+        "id": "Q15",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 26.56,
+        "rrk_ms": 819.16
+      },
+      {
+        "id": "Q16",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.76,
+        "rrk_ms": 793.27
+      },
+      {
+        "id": "Q17",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 29.32,
+        "rrk_ms": 814.81
+      },
+      {
+        "id": "Q18",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 35.18,
+        "rrk_ms": 802.98
+      },
+      {
+        "id": "Q19",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 32.16,
+        "rrk_ms": 872.71
+      },
+      {
+        "id": "Q20",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 10,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 36.2,
+        "rrk_ms": 708.74
+      },
+      {
+        "id": "Q21",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.66,
+        "rrk_ms": 820.59
+      },
+      {
+        "id": "Q22",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.4,
+        "rrk_ms": 804.13
+      },
+      {
+        "id": "Q23",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.5,
+        "rrk_ms": 772.63
+      },
+      {
+        "id": "Q24",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 13.99,
+        "rrk_ms": 899.08
+      },
+      {
+        "id": "Q25",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 17.65,
+        "rrk_ms": 746.46
+      },
+      {
+        "id": "Q26",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 15.37,
+        "rrk_ms": 830.57
+      },
+      {
+        "id": "Q27",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 20.8,
+        "rrk_ms": 800.9
+      },
+      {
+        "id": "Q28",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.31,
+        "rrk_ms": 808.16
+      },
+      {
+        "id": "Q29",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": null,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 14.71,
+        "rrk_ms": 813.65
+      },
+      {
+        "id": "Q30",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 16.27,
+        "rrk_ms": 854.03
+      },
+      {
+        "id": "Q31",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 20.68,
+        "rrk_ms": 666.11
+      },
+      {
+        "id": "Q32",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 25.72,
+        "rrk_ms": 984.98
+      },
+      {
+        "id": "Q33",
+        "hit_at_1": false,
+        "hit_at_3": false,
+        "hit_at_5": false,
+        "rank_at_10": 8,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 24.59,
+        "rrk_ms": 933.54
+      },
+      {
+        "id": "Q34",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 19.58,
+        "rrk_ms": 896.78
+      },
+      {
+        "id": "Q35",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Hyundai Elantra 2012",
+        "ret_ms": 25.39,
+        "rrk_ms": 956.72
+      },
+      {
+        "id": "Q36",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 42.45,
+        "rrk_ms": 887.67
+      },
+      {
+        "id": "Q37",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 35.99,
+        "rrk_ms": 797.7
+      },
+      {
+        "id": "Q38",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 30.69,
+        "rrk_ms": 799.58
+      },
+      {
+        "id": "Q39",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 41.74,
+        "rrk_ms": 806.71
+      },
+      {
+        "id": "Q40",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 36.35,
+        "rrk_ms": 895.88
+      },
+      {
+        "id": "Q41",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 41.7,
+        "rrk_ms": 868.05
+      },
+      {
+        "id": "Q42",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 2,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 43.94,
+        "rrk_ms": 811.53
+      },
+      {
+        "id": "Q43",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 36.99,
+        "rrk_ms": 833.03
+      },
+      {
+        "id": "Q44",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.06,
+        "rrk_ms": 807.67
+      },
+      {
+        "id": "Q45",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 37.27,
+        "rrk_ms": 848.37
+      },
+      {
+        "id": "Q46",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 42.06,
+        "rrk_ms": 810.82
+      },
+      {
+        "id": "Q47",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 38.57,
+        "rrk_ms": 799.55
+      },
+      {
+        "id": "Q48",
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 1,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 38.53,
+        "rrk_ms": 804.67
+      },
+      {
+        "id": "Q49",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 39.15,
+        "rrk_ms": 823.67
+      },
+      {
+        "id": "Q50",
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "hit_at_5": true,
+        "rank_at_10": 3,
+        "filter_applied": "Nissan N16",
+        "ret_ms": 34.63,
+        "rrk_ms": 826.04
+      }
+    ]
+  }
+}

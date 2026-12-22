@@ -1,0 +1,462 @@
+{
+  "config_name": "baseline_dense_k3",
+  "description": "Unchanged baseline: RecursiveCharacterTextSplitter(1000, 200), 5694 chunks, 3744 unique pages, all-MiniLM-L6-v2, FAISS dense-only k=3",
+  "index_stats": {
+    "n_pdfs": 22,
+    "n_unique_pages": 3744,
+    "n_chunks": 5694,
+    "chunking": "RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200) chars"
+  },
+  "metrics": {
+    "n_questions": 20,
+    "hit_at_1": "4/20",
+    "hit_at_1_pct": 20.0,
+    "hit_at_3": "10/20",
+    "hit_at_3_pct": 50.0,
+    "mrr_at_10": 0.3333,
+    "answer_correct": "10/20",
+    "answer_correct_pct": 50.0,
+    "prior_answer_correct_ref": "11/20 (55.0%)"
+  },
+  "latency": {
+    "retrieval_p50_ms": 12.26,
+    "retrieval_p95_ms": 18.79,
+    "router_p50_s": 2.857,
+    "router_p95_s": 7.261,
+    "generation_p50_s": 10.01,
+    "generation_p95_s": 21.958,
+    "e2e_p50_s": 14.578,
+    "e2e_p95_s": 24.396,
+    "prior_run_ref": {
+      "retrieval_p50_ms": 15.91,
+      "router_p50_s": 0.694,
+      "generation_p50_s": 3.787,
+      "e2e_p50_s": 4.484,
+      "e2e_p95_s": 8.989
+    },
+    "note": "Retrieval metrics reproduced identically (Hit@1 4/20, Hit@3 10/20). Upstream Gemini API latency was higher during the fresh run (p50 14.578s vs prior 4.484s) while local FAISS stayed ~12-16 ms. Q14 omitted standard 10 mm on the same missed retrieval (strict 10/20 vs prior 11/20)."
+  },
+  "model": "models/gemini-3.5-flash-lite",
+  "per_question": [
+    {
+      "id": "Q01",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the thermostat opening temperature and full opening lift on the 2012 Hyundai Elantra 1.8L?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 24,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p507",
+        "data/n16-pulsar-almera/ec.pdf:p609",
+        "data/n16-pulsar-almera/ec.pdf:p159"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 2.6684,
+      "retrieval_s": 0.0888,
+      "generation_s": 21.3823,
+      "total_e2e_s": 24.1394,
+      "manual_correct": false,
+      "manual_reason": "Wrong thermostat opening temp (82 C opening / 95 C full open vs gold 88±1.5 C / 100 C)."
+    },
+    {
+      "id": "Q02",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the cooling system coolant capacity for the 2012 Hyundai Elantra?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 24,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p790",
+        "data/n16-pulsar-almera/ma.pdf:p3",
+        "data/2012 hyundai elantra workshop manual.pdf:p78"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 1.9387,
+      "retrieval_s": 0.0123,
+      "generation_s": 19.8003,
+      "total_e2e_s": 21.7512,
+      "manual_correct": false,
+      "manual_reason": "Missed gold page; guessed 5-5.5 L vs gold 5.9-6.3 L."
+    },
+    {
+      "id": "Q03",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the specified idle speed (rpm) with A/C OFF and A/C ON on the 2012 Hyundai Elantra?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 157,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p78",
+        "data/n16-pulsar-almera/ec.pdf:p611",
+        "data/n16-pulsar-almera/ec.pdf:p511"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 2.5547,
+      "retrieval_s": 0.0132,
+      "generation_s": 7.24,
+      "total_e2e_s": 9.808,
+      "manual_correct": false,
+      "manual_reason": "Guessed A/C OFF 650-750, A/C ON 750-850 rpm vs gold 640±100 / 680±100 rpm."
+    },
+    {
+      "id": "Q04",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What are the spark plug types and spark plug gap for the 2012 Hyundai Elantra 1.8L?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 78,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/el.pdf:p10",
+        "data/2012 hyundai elantra workshop manual.pdf:p78",
+        "data/n16-pulsar-almera/el.pdf:p235"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 2,
+      "router_s": 4.3756,
+      "retrieval_s": 0.0151,
+      "generation_s": 7.3292,
+      "total_e2e_s": 11.7199,
+      "manual_correct": true,
+      "manual_reason": "Exact spark plug types (SILZKR6B11 / RER8WMPB4) and gap (1.0-1.1 mm)."
+    },
+    {
+      "id": "Q05",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What are the battery cold cranking amperage (CCA) and specific gravity specifications for the 2012 Hyundai Elantra?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 78,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p84",
+        "data/2012 hyundai elantra workshop manual.pdf:p78",
+        "data/2012 hyundai elantra workshop manual.pdf:p79"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 2,
+      "router_s": 4.5709,
+      "retrieval_s": 0.0123,
+      "generation_s": 24.6915,
+      "total_e2e_s": 29.2746,
+      "manual_correct": false,
+      "manual_reason": "Wrongly claimed manual omits CCA and specific gravity (gold: 550 A CCA, 1.280±0.01 SG on p78)."
+    },
+    {
+      "id": "Q06",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the front brake disc standard thickness and service limit on the 2012 Hyundai Elantra?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 471,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p472",
+        "data/n16-pulsar-almera/br.pdf:p28",
+        "data/2012 hyundai elantra workshop manual.pdf:p445"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 5.2839,
+      "retrieval_s": 0.0128,
+      "generation_s": 8.3722,
+      "total_e2e_s": 13.6689,
+      "manual_correct": false,
+      "manual_reason": "Standard thickness 23 mm correct, but service limit wrong (20.0 mm vs gold 21.4 mm)."
+    },
+    {
+      "id": "Q07",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the connecting rod bearing oil clearance and total engine oil capacity for the 2012 Hyundai Elantra 1.8L?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 23,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p26",
+        "data/n16-pulsar-almera/em.pdf:p148",
+        "data/2012 hyundai elantra workshop manual.pdf:p23"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 3,
+      "router_s": 8.199,
+      "retrieval_s": 0.013,
+      "generation_s": 10.7498,
+      "total_e2e_s": 18.9619,
+      "manual_correct": false,
+      "manual_reason": "Gold p23 was rank 3, yet LLM gave wrong specs (0.020-0.045 mm, 4.0-4.2 L vs gold 0.028-0.046 mm, 4.5 L)."
+    },
+    {
+      "id": "Q08",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the piston to cylinder clearance specification for the 2012 Hyundai Elantra 1.8L?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 22,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p20",
+        "data/n16-pulsar-almera/em.pdf:p167",
+        "data/n16-pulsar-almera/em.pdf:p166"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 2.2538,
+      "retrieval_s": 0.0121,
+      "generation_s": 10.5969,
+      "total_e2e_s": 12.8628,
+      "manual_correct": false,
+      "manual_reason": "Hallucinated 0.070-0.090 mm vs gold 0.02-0.04 mm."
+    },
+    {
+      "id": "Q09",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What is the engine displacement compression ratio and firing order of the 2012 Hyundai Elantra 1.8 DOHC?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 20,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p20",
+        "data/2012 hyundai elantra workshop manual.pdf:p507",
+        "data/2012 hyundai elantra workshop manual.pdf:p217"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "rank_at_10": 1,
+      "router_s": 2.0038,
+      "retrieval_s": 0.0119,
+      "generation_s": 7.0916,
+      "total_e2e_s": 9.1072,
+      "manual_correct": true,
+      "manual_reason": "Exact: 1797 cc, 10.3±0.2:1 compression ratio, firing order 1-3-4-2."
+    },
+    {
+      "id": "Q10",
+      "vehicle": "Hyundai Elantra 2012",
+      "question": "What are the ignition coil primary and secondary resistance values for the 2012 Hyundai Elantra?",
+      "gold_source": "data/2012 Hyundai Elantra Workshop Manual.pdf",
+      "gold_page": 157,
+      "top3_sources_pages": [
+        "data/2012 hyundai elantra workshop manual.pdf:p78",
+        "data/2012 hyundai elantra workshop manual.pdf:p157",
+        "data/2012 hyundai elantra workshop manual.pdf:p201"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 2,
+      "router_s": 2.0187,
+      "retrieval_s": 0.0117,
+      "generation_s": 8.9072,
+      "total_e2e_s": 10.9376,
+      "manual_correct": true,
+      "manual_reason": "Exact: primary 0.75 ohm ±15%, secondary 5.9 kohm ±15% at 20 C."
+    },
+    {
+      "id": "Q11",
+      "vehicle": "Nissan N16",
+      "question": "What is the thermostat valve opening temperature and minimum valve lift on the Nissan N16 QG engine?",
+      "gold_source": "data\\N16-pulsar-almera\\lc.pdf",
+      "gold_page": 15,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/em.pdf:p68",
+        "data/n16-pulsar-almera/ec.pdf:p525",
+        "data/n16-pulsar-almera/ec.pdf:p474"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 3.0459,
+      "retrieval_s": 0.012,
+      "generation_s": 3.9124,
+      "total_e2e_s": 6.9703,
+      "manual_correct": false,
+      "manual_reason": "Opening temp 82 C correct, but confused valve clearance with thermostat lift (>8 mm at 95 C)."
+    },
+    {
+      "id": "Q12",
+      "vehicle": "Nissan N16",
+      "question": "What AC voltage should the crankshaft position sensor (POS) show at idle and 2000 rpm on ECM terminal 85 of the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\ec.pdf",
+      "gold_page": 327,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/ec.pdf:p327",
+        "data/n16-pulsar-almera/ec.pdf:p483",
+        "data/n16-pulsar-almera/ec.pdf:p483"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "rank_at_10": 1,
+      "router_s": 1.0939,
+      "retrieval_s": 0.0129,
+      "generation_s": 4.572,
+      "total_e2e_s": 5.6788,
+      "manual_correct": true,
+      "manual_reason": "Exact: 3-4 V AC at idle and 2000 rpm on ECM terminal 85."
+    },
+    {
+      "id": "Q13",
+      "vehicle": "Nissan N16",
+      "question": "What is the DTC P0420 confirmation rev speed and hold time using CONSULT-II on the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\ec.pdf",
+      "gold_page": 358,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/at.pdf:p224",
+        "data/n16-pulsar-almera/ec.pdf:p71",
+        "data/n16-pulsar-almera/at.pdf:p217"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 3.9186,
+      "retrieval_s": 0.0117,
+      "generation_s": 8.8279,
+      "total_e2e_s": 12.7583,
+      "manual_correct": false,
+      "manual_reason": "Missed P0420 page; generic 70-90 km/h highway cycle vs 3000±500 rpm (3 min) then 2500±500 rpm (~5 min)."
+    },
+    {
+      "id": "Q14",
+      "vehicle": "Nissan N16",
+      "question": "What are the rear disc brake rotor standard thickness minimum thickness and maximum runout on the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\br.pdf",
+      "gold_page": 38,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/br.pdf:p28",
+        "data/n16-pulsar-almera/br.pdf:p100",
+        "data/n16-pulsar-almera/at.pdf:p475"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 1.6443,
+      "retrieval_s": 0.0112,
+      "generation_s": 6.7118,
+      "total_e2e_s": 8.3673,
+      "manual_correct": false,
+      "manual_reason": "Got 9 mm min and 0.07 mm runout, but omitted 10 mm standard thickness (prior run mentioned ~10 mm from memory on same missed retrieval)."
+    },
+    {
+      "id": "Q15",
+      "vehicle": "Nissan N16",
+      "question": "What is the clutch disc facing wear limit to rivet head on the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\cl.pdf",
+      "gold_page": 23,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/cl.pdf:p23",
+        "data/n16-pulsar-almera/at.pdf:p416",
+        "data/n16-pulsar-almera/at.pdf:p413"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "rank_at_10": 1,
+      "router_s": 7.009,
+      "retrieval_s": 0.0112,
+      "generation_s": 12.0157,
+      "total_e2e_s": 19.0359,
+      "manual_correct": true,
+      "manual_reason": "Exact: 0.3 mm (0.012 in.) facing wear limit to rivet head."
+    },
+    {
+      "id": "Q16",
+      "vehicle": "Nissan N16",
+      "question": "What are the hot intake and exhaust valve clearance specifications for checking on the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\em.pdf",
+      "gold_page": 43,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/em.pdf:p68",
+        "data/n16-pulsar-almera/em.pdf:p45",
+        "data/n16-pulsar-almera/em.pdf:p134"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 6.0516,
+      "retrieval_s": 0.0121,
+      "generation_s": 9.4232,
+      "total_e2e_s": 15.487,
+      "manual_correct": true,
+      "manual_reason": "Exact: hot intake 0.21-0.49 mm, exhaust 0.30-0.58 mm (via adjacent em.pdf:p45)."
+    },
+    {
+      "id": "Q17",
+      "vehicle": "Nissan N16",
+      "question": "What are the standard and minimum engine compression pressure values for the Nissan N16 QG15DE engine?",
+      "gold_source": "data\\N16-pulsar-almera\\em.pdf",
+      "gold_page": 14,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/em.pdf:p65",
+        "data/n16-pulsar-almera/em.pdf:p14",
+        "data/n16-pulsar-almera/at.pdf:p472"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 2,
+      "router_s": 2.0528,
+      "retrieval_s": 0.0108,
+      "generation_s": 14.1518,
+      "total_e2e_s": 16.2155,
+      "manual_correct": true,
+      "manual_reason": "Exact: QG15DE 1372 kPa (198.9 psi) std, 1176 kPa (170.5 psi) min, max diff 98 kPa (note: wrote ~14/12 bar from kg/cm2 rounding)."
+    },
+    {
+      "id": "Q18",
+      "vehicle": "Nissan N16",
+      "question": "What automatic transmission DTC codes correspond to Shift Solenoid Valve A Shift Solenoid Valve B and T/C Clutch Solenoid Valve on the Nissan N16?",
+      "gold_source": "data\\N16-pulsar-almera\\at.pdf",
+      "gold_page": 55,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/at.pdf:p76",
+        "data/n16-pulsar-almera/at.pdf:p247",
+        "data/n16-pulsar-almera/at.pdf:p222"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "rank_at_10": null,
+      "router_s": 7.2118,
+      "retrieval_s": 0.0145,
+      "generation_s": 13.5798,
+      "total_e2e_s": 20.806,
+      "manual_correct": true,
+      "manual_reason": "Exact: P0750 (A), P0755 (B), P0740 (T/C clutch)."
+    },
+    {
+      "id": "Q19",
+      "vehicle": "Nissan N16",
+      "question": "Which refrigerant type is used in the Nissan N16 A/C system and can it be mixed with R-12?",
+      "gold_source": "data\\N16-pulsar-almera\\ha.pdf",
+      "gold_page": 1,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/ha.pdf:p1",
+        "data/2012 hyundai elantra workshop manual.pdf:p792",
+        "data/n16-pulsar-almera/ha.pdf:p10"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "rank_at_10": 1,
+      "router_s": 3.9955,
+      "retrieval_s": 0.0135,
+      "generation_s": 11.9836,
+      "total_e2e_s": 15.9926,
+      "manual_correct": true,
+      "manual_reason": "Exact: HFC-134a (R-134a), must never be mixed with CFC-12 (R-12)."
+    },
+    {
+      "id": "Q20",
+      "vehicle": "Nissan N16",
+      "question": "What DTC code indicates a Mass Air Flow Sensor (MAFS) fault in the Nissan N16 QG manual?",
+      "gold_source": "data\\N16-pulsar-almera\\ec.pdf",
+      "gold_page": 187,
+      "top3_sources_pages": [
+        "data/n16-pulsar-almera/ec.pdf:p678",
+        "data/n16-pulsar-almera/ec.pdf:p186",
+        "data/n16-pulsar-almera/ec.pdf:p187"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "rank_at_10": 3,
+      "router_s": 2.2684,
+      "retrieval_s": 0.0122,
+      "generation_s": 21.8138,
+      "total_e2e_s": 24.0943,
+      "manual_correct": true,
+      "manual_reason": "Exact: DTC P0100 (MAFS)."
+    }
+  ]
+}

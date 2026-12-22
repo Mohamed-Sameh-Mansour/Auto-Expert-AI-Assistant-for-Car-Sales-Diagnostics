@@ -1,0 +1,55 @@
+# Secrets & API keys
+.env
+.env.*
+!.env.example
+API key.txt
+*api*key*.txt
+*.key
+*.pem
+*secret*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+
+# Copyrighted / large service-manual PDFs & raw data
+*.pdf
+data/
+
+# Vector indexes & binary index artifacts
+faiss_index_*/
+*.faiss
+*.pkl
+*.index
+*.bin
+
+# Local model caches
+.cache/
+.huggingface/
+huggingface/
+models/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Logs
+*.log
+
+# Local/temporary artifacts & nested clone
+Auto-Expert-AI-Assistant-for-Car-Sales-Diagnostics/
+measurements.md
+eval/_*
+eval/auto_expert_raw.txt
+eval/auto_expert_summary.json
+eval/results_20.csv
+*.png
